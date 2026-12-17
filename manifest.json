@@ -1,0 +1,18 @@
+{
+  "name": "MY LIFE",
+  "short_name": "MY LIFE",
+  "description": "Your personal diary, planner and memory space",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d9c3ea",
+  "theme_color": "#a493cf",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
